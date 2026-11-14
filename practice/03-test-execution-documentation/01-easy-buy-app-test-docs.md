@@ -647,7 +647,7 @@ Three defects were identified:
 * Incorrect password validation message
 * Password length validation failure
 
-The email validation defect was fixed and successfully retested.
+The email validation defect was fixed and successfully retested.  
 The password validation defect was fixed and successfully retested.
 
 The remaining defects should be addressed before the Login feature is considered ready for release.

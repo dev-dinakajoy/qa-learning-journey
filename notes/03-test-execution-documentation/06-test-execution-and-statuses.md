@@ -167,7 +167,7 @@ Actual: The system rejects the invalid email and displays the email validation m
 Status: Pass
 ```
 
-Remember: dff**Pass means the software behaved as expected.**
+Remember: **Pass means the software behaved as expected.**
 
 It does not necessarily mean that the user successfully completed an action.
 

@@ -236,3 +236,60 @@ The application features included:
 ### Next
 
 Continue practicing Test Planning and learn how to create a complete, professional test plan for a real-world application.
+
+## October 24, 2026
+
+### What I learned
+
+Today I learned the fundamentals of Web Testing:
+
+- How web applications work
+- Client-server architecture
+- HTTP and HTTPS
+- HTTP methods: GET, POST, PUT, PATCH, and DELETE
+- HTTP status codes
+- Request and response headers
+- Cookies and sessions
+- Browser DevTools
+- Inspecting network requests and responses
+- Basic web security testing
+- Authentication and authorization
+- Identifying potential security defects
+
+### What clicked for me
+
+I understood that testing a web application involves more than checking whether the user interface works correctly.
+
+A QA tester also needs to understand how the browser communicates with the server, how requests and responses work, and how to investigate problems using browser developer tools.
+
+I also learned that the Network tab can help me investigate what happens behind the scenes when I perform an action, such as logging in or placing an order.
+
+For security testing, I understood that I need to investigate suspicious behavior carefully and collect evidence before reporting a confirmed defect.
+
+### What I practiced
+
+I practiced using browser DevTools to investigate web application behavior.
+
+My practical exercises included:
+
+- Inspecting HTTP requests and responses in the Network tab
+- Identifying HTTP methods and status codes
+- Examining request and response headers
+- Observing how the application behaves during authentication
+- Investigating whether protected pages remain accessible after logout
+- Checking how the application handles unauthorized access
+- Recording evidence to support potential security defect reports
+
+I also practiced distinguishing between a potential security issue and a confirmed defect, using observed behavior and available evidence to support my findings.
+
+### What I still need to understand
+
+- HTTP request and response analysis in more depth
+- Common web security vulnerabilities
+- How to document reproducible security defects
+- How to use DevTools more effectively during investigations
+
+### Next
+
+Continue practicing web testing and learn more about web security testing, including common web security vulnerabilities and document findings clearly.
+
