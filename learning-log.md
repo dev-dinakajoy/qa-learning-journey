@@ -199,7 +199,7 @@ A good test plan sets clear expectations for the testing process and helps the t
 
 ### What I practiced
 
-I created a **Test Plan for a Food Delivery Web Application**.
+I created a **Test Plan for QuickBite: A Food Delivery Web Application**.
 
 I defined:
 
@@ -293,3 +293,64 @@ I also practiced distinguishing between a potential security issue and a confirm
 
 Continue practicing web testing and learn more about web security testing, including common web security vulnerabilities and document findings clearly.
 
+## November, 12 2026
+
+### What I learned
+
+Today I learned the fundamentals of API Testing:
+
+- What APIs are and how they work
+- How frontend applications communicate with backend services
+- HTTP methods: GET, POST, PUT, PATCH, and DELETE
+- HTTP status codes
+- Request headers and response headers
+- JSON request and response bodies
+- API testing with Postman
+- API test scenarios and test cases
+- Authentication and authorization
+- Token-based authentication
+- Positive and negative API testing
+- API security testing
+- SQL injection concepts
+- Writing automated API assertions in Postman
+
+### What clicked for me
+
+I understood that API testing allows QA testers to verify how different parts of an application communicate without relying on the user interface.
+
+An API can return a successful status code while still providing incorrect data or exposing sensitive information.
+
+I also learned that testing APIs involves checking more than status codes. I need to verify response bodies, headers, data accuracy, authentication, authorization, and how the API handles invalid requests.
+
+### What I practiced
+
+I practiced API testing using Postman and JSONPlaceholder.
+
+My exercises included:
+
+- Sending GET, POST, PUT, PATCH, and DELETE requests.
+- Checking HTTP status codes and response bodies.
+- Testing valid and invalid registration data.
+- Writing API test scenarios and test cases.
+- Testing login and token authentication scenarios.
+- Checking missing, invalid, expired, and tampered tokens.
+- Investigating authorization issues such as IDOR.
+- Testing restaurant search with valid and potentially malicious inputs.
+- Writing bug reports for API defects.
+- Creating basic automated assertions in Postman using JavaScript.
+
+I also practiced writing test cases for the QuickBite API.
+
+### What I still need to understand
+
+- Writing more advanced Postman automation scripts.
+- Organizing API test collections.
+- Environment variables and reusable test data.
+- Chaining API requests.
+- Running automated API test collections.
+- API performance testing.
+- Integrating API tests into CI/CD pipelines.
+
+### Next
+
+Move to **Level 7 — SQL & Database Testing** and learn how to verify data stored in databases, write SQL queries, and identify data-related defects.
