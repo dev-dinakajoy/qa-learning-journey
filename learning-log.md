@@ -354,3 +354,64 @@ I also practiced writing test cases for the QuickBite API.
 ### Next
 
 Move to **Level 7 — SQL & Database Testing** and learn how to verify data stored in databases, write SQL queries, and identify data-related defects.
+
+## November, 24 2026
+
+### What I learned
+
+Today I learned the fundamentals of SQL and Database Testing:
+
+- Database, DBMS, and RDBMS
+- Tables, rows, and columns
+- SQL basics
+- SELECT, INSERT, UPDATE, and DELETE
+- Filtering and sorting records
+- SQL JOIN operations
+- Aggregate functions: COUNT, SUM, AVG, MIN, and MAX
+- GROUP BY and HAVING
+- Database constraints: PRIMARY KEY, FOREIGN KEY, UNIQUE, NOT NULL, CHECK, and DEFAULT
+- Data integrity testing
+- API and database verification
+- Database transactions: COMMIT and ROLLBACK
+
+### What clicked for me
+
+I understood that API testing alone isn't always enough to confirm that an application handles data correctly.
+
+A successful API response doesn't necessarily mean the correct data was stored in the database.
+
+As a QA tester, I need to verify that data is inserted, updated, retrieved, and deleted correctly.
+
+I also learned that database constraints help maintain data integrity, while transactions ensure that related database operations are completed successfully or rolled back when something goes wrong.
+
+### What I practiced
+
+I practiced writing SQL queries and verifying database behavior.
+
+My exercises included:
+
+- Retrieving records using SELECT.
+- Filtering records using WHERE.
+- Inserting, updating, and deleting records.
+- Joining related tables.
+- Using aggregate functions and GROUP BY.
+- Testing database constraints.
+- Verifying order totals and statuses.
+- Comparing API responses with database records.
+- Testing database transactions using COMMIT and ROLLBACK.
+- Investigating scenarios that could cause duplicate records or overselling.
+
+I also practiced using QuickBite order examples to verify data consistency between the API and database.
+
+### What I still need to understand
+
+- Writing more complex SQL queries.
+- Advanced JOIN operations and subqueries.
+- Database performance testing.
+- Indexing and query optimization.
+- Working with database testing tools.
+- Automating database tests.
+
+### Next
+
+Move to **Level 8 — Test Automation** and learn how to automate repetitive tests using automation tools and frameworks.
